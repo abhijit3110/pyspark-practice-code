@@ -1,0 +1,20 @@
+bundle:
+  name: DABDEMO
+
+include:
+  - src/*.yml
+  - src/environment/*.yml
+  - resources/jobs/*.yml
+  - resources/pipeline/*.yml
+  
+permissions:
+  - user_name: abhijitrajput850@gmail.com
+    level: CAN_MANAGE
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: 
+        https://dbc-30ef802f-ed5d.cloud.databricks.com/
